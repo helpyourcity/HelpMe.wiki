@@ -3,7 +3,7 @@
 
 ## Target audience: 
 * millennials to baby boomers
-    * millennials will not have many problems using the app, but those new to technology will need an intuitive UX/UI 
+    * LOGIC: Our target audience will consist of users anywhere between the millennial and baby boomer age range.  We are generalizing that all of our users own a smartphone and have a basic knowledge of app usage.  Any users above the baby boomer age range we assume have little to no knowledge of smartphones and/or do not own a smartphone.  These users will likely just use 911 as a rescue service anyway.
 
 ## MVP  
 * "request help" button
